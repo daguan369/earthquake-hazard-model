@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this model, its hazard fields, or its evaluation results, please cite the version and fingerprint below so the numbers stay reproducible."
+title: "Earthquake Hazard Model v2.1.1 (地震危险性模型)"
+abstract: >-
+  A probabilistic seismic hazard model on a global 0.5-degree grid (259,200 cells).
+  Each cell reports the probability of at least one M>=5/6/7 event within a chosen
+  window and the 50-year moment-equivalent magnitude. The production field is assembled
+  by hazard_model_v2 (multi-scale Gaussian kernel + ETAS aftershocks + observed-rate
+  anchoring) and is evaluated on a held-out TEST period (2022-2026.85) that was run
+  only once. Reported skill: top-1% capture 62.0 / 65.4 / 60.9 percent and information
+  gain 4.72 / 4.85 / 4.46 bits for M5 / M6 / M7. This is a probabilistic hazard
+  assessment, not deterministic earthquake prediction.
+authors:
+  - family-names: "邓"
+    given-names: "家鹏"
+version: "2.1.1"
+date-released: "2026-12-14"
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0/"
+repository-code: "https://github.com/daguan369/earthquake-hazard-model"
+keywords:
+  - seismic hazard
+  - probabilistic hazard assessment
+  - earthquake
+  - ETAS
+  - Gutenberg-Richter
+  - Molchan diagram
+  - information gain
+identifiers:
+  - type: other
+    value: "b6a3a55fca0cef11"
+    description: "Model fingerprint (sha256 prefix over frozen code files and parameters), see data/MODEL_VERSION.json"

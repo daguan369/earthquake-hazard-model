@@ -1,0 +1,207 @@
+{
+  "protocol": {
+    "grid_build_end": 2013.0,
+    "weight_fit": [
+      2013.0,
+      2017.0
+    ],
+    "validate": [
+      2017.0,
+      2022.0
+    ],
+    "test": [
+      2022.0,
+      2026.85
+    ],
+    "selection": "配置由 eval_threshold_scan.py 在 VALIDATE 上选出, TEST 只跑一次; 本脚本直接调用生产 FIELD_CFG, 因此公布数字与运行模型完全一致。",
+    "sigma_ladder": [
+      0.2,
+      0.3,
+      0.45,
+      0.7,
+      1.0,
+      1.5,
+      2.2,
+      3.0
+    ],
+    "n_cells": 259200
+  },
+  "global_rates": {
+    "M5": 1789.2,
+    "M6": 149.0,
+    "M7": 15.1
+  },
+  "thresholds": {
+    "M5": {
+      "magnitude_threshold": 5.0,
+      "field_cfg": {
+        "cat_min_mag": 5.0,
+        "years_back": 130.0,
+        "floor": 0.03
+      },
+      "kernel_weights": [
+        0.401,
+        0.423,
+        0.082,
+        0.025,
+        0.023,
+        0.0,
+        0.0,
+        0.045
+      ],
+      "n_source_events": 42844,
+      "validate": {
+        "n_events": 8709,
+        "top1pct_capture": 57.76782638649672,
+        "top5pct_capture": 90.22849925364565,
+        "info_gain_bits": 4.588059421466079,
+        "molchan_alpha": 0.954612452139053,
+        "legacy": {
+          "n_events": 8709,
+          "top1pct_capture": 53.301182684579175,
+          "top5pct_capture": 88.34538982661616,
+          "info_gain_bits": 2.9167774888444837,
+          "molchan_alpha": 0.9452627089331457
+        }
+      },
+      "test": {
+        "n_events": 8884,
+        "top1pct_capture": 61.97658712291761,
+        "top5pct_capture": 91.44529491220172,
+        "info_gain_bits": 4.716128333895553,
+        "molchan_alpha": 0.9604540800391604,
+        "legacy": {
+          "n_events": 8884,
+          "top1pct_capture": 57.78928410625844,
+          "top5pct_capture": 88.89013957676723,
+          "info_gain_bits": 2.819837341691283,
+          "molchan_alpha": 0.9439135917115524
+        }
+      },
+      "test_bootstrap": {
+        "top1pct_ci95": [
+          61.01,
+          62.97
+        ],
+        "info_gain_ci95": [
+          4.67,
+          4.767
+        ]
+      }
+    },
+    "M6": {
+      "magnitude_threshold": 6.0,
+      "field_cfg": {
+        "cat_min_mag": 5.5,
+        "years_back": 130.0,
+        "floor": 0.03
+      },
+      "kernel_weights": [
+        0.26,
+        0.531,
+        0.113,
+        0.035,
+        0.011,
+        0.0,
+        0.0,
+        0.05
+      ],
+      "n_source_events": 25692,
+      "validate": {
+        "n_events": 668,
+        "top1pct_capture": 60.928143712574844,
+        "top5pct_capture": 92.06586826347305,
+        "info_gain_bits": 4.715240437421229,
+        "molchan_alpha": 0.9568623863384342,
+        "legacy": {
+          "n_events": 668,
+          "top1pct_capture": 55.38922155688623,
+          "top5pct_capture": 88.17365269461078,
+          "info_gain_bits": 2.928711532600764,
+          "molchan_alpha": 0.9483029716030902
+        }
+      },
+      "test": {
+        "n_events": 644,
+        "top1pct_capture": 65.37267080745342,
+        "top5pct_capture": 91.30434782608695,
+        "info_gain_bits": 4.845373181750079,
+        "molchan_alpha": 0.9630398478835979,
+        "legacy": {
+          "n_events": 644,
+          "top1pct_capture": 57.608695652173914,
+          "top5pct_capture": 88.81987577639751,
+          "info_gain_bits": 3.348446724232519,
+          "molchan_alpha": 0.9501314004869258
+        }
+      },
+      "test_bootstrap": {
+        "top1pct_ci95": [
+          61.64,
+          69.1
+        ],
+        "info_gain_ci95": [
+          4.649,
+          5.029
+        ]
+      }
+    },
+    "M7": {
+      "magnitude_threshold": 7.0,
+      "field_cfg": {
+        "cat_min_mag": 6.0,
+        "years_back": 130.0,
+        "floor": 0.02
+      },
+      "kernel_weights": [
+        0.254,
+        0.327,
+        0.233,
+        0.106,
+        0.024,
+        0.0,
+        0.0,
+        0.056
+      ],
+      "n_source_events": 12810,
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 46.774193548387096,
+        "top5pct_capture": 91.93548387096774,
+        "info_gain_bits": 4.445288455326641,
+        "molchan_alpha": 0.964683144165671,
+        "legacy": {
+          "n_events": 62,
+          "top1pct_capture": 41.935483870967744,
+          "top5pct_capture": 80.64516129032258,
+          "info_gain_bits": 2.605951772414897,
+          "molchan_alpha": 0.9459317751891677
+        }
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 60.86956521739131,
+        "top5pct_capture": 86.95652173913044,
+        "info_gain_bits": 4.459610717735774,
+        "molchan_alpha": 0.9547398349436393,
+        "legacy": {
+          "n_events": 69,
+          "top1pct_capture": 59.42028985507246,
+          "top5pct_capture": 82.6086956521739,
+          "info_gain_bits": 1.653280115769695,
+          "molchan_alpha": 0.9298263888888889
+        }
+      },
+      "test_bootstrap": {
+        "top1pct_ci95": [
+          49.28,
+          72.46
+        ],
+        "info_gain_ci95": [
+          3.688,
+          5.088
+        ]
+      }
+    }
+  }
+}

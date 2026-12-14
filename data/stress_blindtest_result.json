@@ -1,0 +1,41 @@
+{
+  "protocol": "data/prespec_stress_blindtest.md",
+  "protocol_sha256": "0b3452b2f8c435119eb11dd474c441d2fea4ae71a2d039cb9ed5262b66db4d29",
+  "catalog_sha256": "dd55dfd68190bbad4dec12c9b57b8cc2261700d9769c7dc2a6f4ad3275074e45",
+  "q95_train_only": 0.9437194339737802,
+  "grid": "14x36 @10deg",
+  "train_period": "2016-01-01..2021-12-31",
+  "test_period": "2022-01-01..2026-12-01",
+  "train": {
+    "hot_cell_months": 1815,
+    "hits": 96,
+    "hit_rate": 0.05289256198347107,
+    "baseline_rate": 0.005869708994708994,
+    "lift": 9.011104644395298,
+    "cell_months": 36288
+  },
+  "test": {
+    "hot_cell_months": 1494,
+    "hits": 89,
+    "hit_rate": 0.059571619812583666,
+    "baseline_rate": 0.0061541565778853915,
+    "lift": 9.679899927579168,
+    "cell_months": 29736,
+    "z": 26.400659437414593,
+    "p_one_sided": 6.732441209724178e-154
+  },
+  "control_A_cell_fixed_effect": {
+    "n_cells_usable": 47,
+    "observed_mean_cell_lift": 1.011484192694646,
+    "perm_null_mean": 1.0090678716383652,
+    "perm_null_p95": 1.578953442209539,
+    "empirical_p": 0.475
+  },
+  "control_B_spatiotemporal_permutation": {
+    "perm_lift_mean": 9.70027317676928,
+    "perm_lift_std": 0.7575473157124739,
+    "main_lift": 9.679899927579168
+  },
+  "verdict": "SPATIAL_CONFOUND_ONLY",
+  "interpretation": "lift 仅来自高活动区空间混淆，无时间预测力"
+}

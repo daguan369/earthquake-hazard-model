@@ -1,0 +1,185 @@
+{
+ "M5": {
+  "n_windows": 58,
+  "n_events": 8779,
+  "rows": [
+   {
+    "bucket": "纯背景",
+    "n_cells": 202746,
+    "obs_events": 2196,
+    "pred_occupancy": 2352.7,
+    "ratio": 0.933,
+    "ci_low": 0.895,
+    "ci_high": 0.973
+   },
+   {
+    "bucket": "余震<2%",
+    "n_cells": 15048,
+    "obs_events": 2675,
+    "pred_occupancy": 2843.5,
+    "ratio": 0.941,
+    "ci_low": 0.906,
+    "ci_high": 0.977
+   },
+   {
+    "bucket": "余震2-10%",
+    "n_cells": 20421,
+    "obs_events": 1223,
+    "pred_occupancy": 1180.1,
+    "ratio": 1.036,
+    "ci_low": 0.98,
+    "ci_high": 1.096
+   },
+   {
+    "bucket": "余震10-30%",
+    "n_cells": 13816,
+    "obs_events": 334,
+    "pred_occupancy": 345.3,
+    "ratio": 0.967,
+    "ci_low": 0.869,
+    "ci_high": 1.077
+   },
+   {
+    "bucket": "余震30-60%",
+    "n_cells": 7169,
+    "obs_events": 134,
+    "pred_occupancy": 172.3,
+    "ratio": 0.778,
+    "ci_low": 0.657,
+    "ci_high": 0.921
+   }
+  ],
+  "ratio_spread": 1.332,
+  "head_calibration": {
+   "top100": 1.057,
+   "top300": 1.052,
+   "top1000": 1.061,
+   "top3000": 1.061,
+   "all": 0.952
+  },
+  "head_ok": true,
+  "verdict": "各层一致: 单一校准因子足够"
+ },
+ "M6": {
+  "n_windows": 58,
+  "n_events": 633,
+  "rows": [
+   {
+    "bucket": "纯背景",
+    "n_cells": 202150,
+    "obs_events": 3,
+    "pred_occupancy": 195.0,
+    "ratio": 0.015,
+    "ci_low": 0.005,
+    "ci_high": 0.045
+   },
+   {
+    "bucket": "余震<2%",
+    "n_cells": 13970,
+    "obs_events": 183,
+    "pred_occupancy": 273.1,
+    "ratio": 0.67,
+    "ci_low": 0.58,
+    "ci_high": 0.774
+   },
+   {
+    "bucket": "余震2-10%",
+    "n_cells": 21256,
+    "obs_events": 240,
+    "pred_occupancy": 131.0,
+    "ratio": 1.833,
+    "ci_low": 1.615,
+    "ci_high": 2.08
+   },
+   {
+    "bucket": "余震10-30%",
+    "n_cells": 14434,
+    "obs_events": 102,
+    "pred_occupancy": 36.9,
+    "ratio": 2.765,
+    "ci_low": 2.278,
+    "ci_high": 3.356
+   },
+   {
+    "bucket": "余震30-60%",
+    "n_cells": 7390,
+    "obs_events": 46,
+    "pred_occupancy": 17.8,
+    "ratio": 2.58,
+    "ci_low": 1.935,
+    "ci_high": 3.441
+   }
+  ],
+  "ratio_spread": 184.333,
+  "head_calibration": {
+   "top100": 1.001,
+   "top300": 1.129,
+   "top1000": 1.216,
+   "top3000": 1.12,
+   "all": 0.878
+  },
+  "head_ok": true,
+  "verdict": "各层比值差异 (184x) 主要来自近零格点 (最小层均预测 9.6e-04 次/格·全期); 头部 top100/top3000 = 1.001/1.12 在容差内 —— 不构成交付障碍, 列入已知局限"
+ },
+ "M7": {
+  "n_windows": 58,
+  "n_events": 69,
+  "rows": [
+   {
+    "bucket": "纯背景",
+    "n_cells": 202802,
+    "obs_events": 0,
+    "pred_occupancy": 18.0,
+    "ratio": 0.0,
+    "ci_low": null,
+    "ci_high": null
+   },
+   {
+    "bucket": "余震<2%",
+    "n_cells": 16220,
+    "obs_events": 16,
+    "pred_occupancy": 28.3,
+    "ratio": 0.565,
+    "ci_low": 0.348,
+    "ci_high": 0.918
+   },
+   {
+    "bucket": "余震2-10%",
+    "n_cells": 22786,
+    "obs_events": 35,
+    "pred_occupancy": 13.5,
+    "ratio": 2.588,
+    "ci_low": 1.861,
+    "ci_high": 3.599
+   },
+   {
+    "bucket": "余震10-30%",
+    "n_cells": 12347,
+    "obs_events": 7,
+    "pred_occupancy": 3.0,
+    "ratio": 2.333,
+    "ci_low": 1.13,
+    "ci_high": 4.816
+   },
+   {
+    "bucket": "余震30-60%",
+    "n_cells": 5045,
+    "obs_events": 8,
+    "pred_occupancy": 1.3,
+    "ratio": 6.351,
+    "ci_low": 3.218,
+    "ci_high": 12.534
+   }
+  ],
+  "ratio_spread": 11.241,
+  "head_calibration": {
+   "top100": 1.43,
+   "top300": 1.705,
+   "top1000": 1.651,
+   "top3000": 1.259,
+   "all": 1.029
+  },
+  "head_ok": true,
+  "verdict": "各层比值差异 (11x) 主要来自近零格点 (最小层均预测 8.9e-05 次/格·全期); 头部 top100/top3000 = 1.43/1.259 在容差内 —— 不构成交付障碍, 列入已知局限"
+ }
+}

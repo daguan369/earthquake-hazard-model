@@ -1,0 +1,2077 @@
+{
+  "protocol": {
+    "grid_build_end": 2013.0,
+    "weight_fit": [
+      2013.0,
+      2017.0
+    ],
+    "fit_period": [
+      2017.0,
+      2022.0
+    ],
+    "test_period": [
+      2022.0,
+      2026.81
+    ],
+    "window_days": 30.0,
+    "note": "k 只在 VALIDATE(2017–2022) 上拟合, TEST(2022–2026) 只用于验证。概率场按 30 天窗口做严格因果积分, 余震只用窗口起点前的主震。"
+  },
+  "generated_at": "2026-12-14T12:51:15",
+  "factors": {
+    "5.0": 0.7445,
+    "6.0": 0.8276,
+    "7.0": 0.8064
+  },
+  "thresholds": {
+    "M5": {
+      "mag_threshold": 5.0,
+      "field_cfg": {
+        "cat_min_mag": 5.0,
+        "years_back": 130.0,
+        "floor": 0.03,
+        "note": "VAL IG 4.576 / TEST Top1% 61.7 IG 4.696"
+      },
+      "n_source_events": 42844,
+      "kernel_weights": [
+        0.401,
+        0.423,
+        0.082,
+        0.025,
+        0.023,
+        0.0,
+        0.0,
+        0.045
+      ],
+      "k": 0.7445,
+      "validate_before": {
+        "k": 1.0,
+        "expected_occupancy": 8669.1,
+        "observed_occupancy": 6482,
+        "obs_over_pred": 0.748,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 410,
+            "mean_predicted": 5.9e-07,
+            "observed_rate": 0.00012195,
+            "obs_over_pred": 206.701,
+            "obs_over_pred_ci": [
+              70.297,
+              607.685
+            ],
+            "n_observed_windows": 3
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 722,
+            "mean_predicted": 1.96e-06,
+            "observed_rate": 4.617e-05,
+            "obs_over_pred": 23.497,
+            "obs_over_pred_ci": [
+              6.444,
+              85.676
+            ],
+            "n_observed_windows": 2
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 124563,
+            "mean_predicted": 9.35e-06,
+            "observed_rate": 3.08e-06,
+            "obs_over_pred": 0.329,
+            "obs_over_pred_ci": [
+              0.219,
+              0.494
+            ],
+            "n_observed_windows": 23
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 72926,
+            "mean_predicted": 1.523e-05,
+            "observed_rate": 1.463e-05,
+            "obs_over_pred": 0.96,
+            "obs_over_pred_ci": [
+              0.752,
+              1.226
+            ],
+            "n_observed_windows": 64
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 23760,
+            "mean_predicted": 5.456e-05,
+            "observed_rate": 6.453e-05,
+            "obs_over_pred": 1.183,
+            "obs_over_pred_ci": [
+              0.965,
+              1.45
+            ],
+            "n_observed_windows": 92
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 12057,
+            "mean_predicted": 0.00018461,
+            "observed_rate": 0.00012579,
+            "obs_over_pred": 0.681,
+            "obs_over_pred_ci": [
+              0.555,
+              0.837
+            ],
+            "n_observed_windows": 91
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 9429,
+            "mean_predicted": 0.00054738,
+            "observed_rate": 0.00046841,
+            "obs_over_pred": 0.856,
+            "obs_over_pred_ci": [
+              0.759,
+              0.965
+            ],
+            "n_observed_windows": 265
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 6628,
+            "mean_predicted": 0.00187541,
+            "observed_rate": 0.00135033,
+            "obs_over_pred": 0.72,
+            "obs_over_pred_ci": [
+              0.662,
+              0.783
+            ],
+            "n_observed_windows": 537
+          },
+          {
+            "bin_lo": 0.003,
+            "bin_hi": 0.01,
+            "n_cells": 5438,
+            "mean_predicted": 0.00556281,
+            "observed_rate": 0.00441032,
+            "obs_over_pred": 0.793,
+            "obs_over_pred_ci": [
+              0.753,
+              0.835
+            ],
+            "n_observed_windows": 1439
+          },
+          {
+            "bin_lo": 0.01,
+            "bin_hi": 0.03,
+            "n_cells": 2382,
+            "mean_predicted": 0.01670669,
+            "observed_rate": 0.0124895,
+            "obs_over_pred": 0.748,
+            "obs_over_pred_ci": [
+              0.714,
+              0.783
+            ],
+            "n_observed_windows": 1785
+          },
+          {
+            "bin_lo": 0.03,
+            "bin_hi": 0.1,
+            "n_cells": 812,
+            "mean_predicted": 0.05093247,
+            "observed_rate": 0.0363711,
+            "obs_over_pred": 0.714,
+            "obs_over_pred_ci": [
+              0.682,
+              0.747
+            ],
+            "n_observed_windows": 1772
+          },
+          {
+            "bin_lo": 0.1,
+            "bin_hi": 1.01,
+            "n_cells": 73,
+            "mean_predicted": 0.13274923,
+            "observed_rate": 0.093379,
+            "obs_over_pred": 0.703,
+            "obs_over_pred_ci": [
+              0.641,
+              0.771
+            ],
+            "n_observed_windows": 409
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 1448.1,
+            "observed_windows": 1010,
+            "obs_over_pred": 0.697
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 4996.2,
+            "observed_windows": 3574,
+            "obs_over_pred": 0.715
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 7831.9,
+            "observed_windows": 5785,
+            "obs_over_pred": 0.739
+          }
+        },
+        "calibration_slope": {
+          "slope": 0.976,
+          "intercept": -0.172,
+          "n_bins": 10
+        }
+      },
+      "validate_after": {
+        "k": 0.7445,
+        "expected_occupancy": 6482.0,
+        "observed_occupancy": 6482,
+        "obs_over_pred": 1.0,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 542,
+            "mean_predicted": 5.4e-07,
+            "observed_rate": 9.225e-05,
+            "obs_over_pred": 170.005,
+            "obs_over_pred_ci": [
+              57.817,
+              499.824
+            ],
+            "n_observed_windows": 3
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 920,
+            "mean_predicted": 1.96e-06,
+            "observed_rate": 3.623e-05,
+            "obs_over_pred": 18.482,
+            "obs_over_pred_ci": [
+              5.068,
+              67.392
+            ],
+            "n_observed_windows": 2
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 162323,
+            "mean_predicted": 7.3e-06,
+            "observed_rate": 4.31e-06,
+            "obs_over_pred": 0.591,
+            "obs_over_pred_ci": [
+              0.437,
+              0.798
+            ],
+            "n_observed_windows": 42
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 42399,
+            "mean_predicted": 1.659e-05,
+            "observed_rate": 2.359e-05,
+            "obs_over_pred": 1.421,
+            "obs_over_pred_ci": [
+              1.104,
+              1.83
+            ],
+            "n_observed_windows": 60
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 19736,
+            "mean_predicted": 5.442e-05,
+            "observed_rate": 8.276e-05,
+            "obs_over_pred": 1.521,
+            "obs_over_pred_ci": [
+              1.248,
+              1.853
+            ],
+            "n_observed_windows": 98
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 11458,
+            "mean_predicted": 0.00018425,
+            "observed_rate": 0.00016873,
+            "obs_over_pred": 0.916,
+            "obs_over_pred_ci": [
+              0.764,
+              1.098
+            ],
+            "n_observed_windows": 116
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 8073,
+            "mean_predicted": 0.00055094,
+            "observed_rate": 0.00065238,
+            "obs_over_pred": 1.184,
+            "obs_over_pred_ci": [
+              1.061,
+              1.322
+            ],
+            "n_observed_windows": 316
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 6517,
+            "mean_predicted": 0.00179961,
+            "observed_rate": 0.00169557,
+            "obs_over_pred": 0.942,
+            "obs_over_pred_ci": [
+              0.873,
+              1.017
+            ],
+            "n_observed_windows": 663
+          },
+          {
+            "bin_lo": 0.003,
+            "bin_hi": 0.01,
+            "n_cells": 4809,
+            "mean_predicted": 0.00540422,
+            "observed_rate": 0.00585707,
+            "obs_over_pred": 1.084,
+            "obs_over_pred_ci": [
+              1.033,
+              1.137
+            ],
+            "n_observed_windows": 1690
+          },
+          {
+            "bin_lo": 0.01,
+            "bin_hi": 0.03,
+            "n_cells": 1827,
+            "mean_predicted": 0.01636722,
+            "observed_rate": 0.01599161,
+            "obs_over_pred": 0.977,
+            "obs_over_pred_ci": [
+              0.933,
+              1.023
+            ],
+            "n_observed_windows": 1753
+          },
+          {
+            "bin_lo": 0.03,
+            "bin_hi": 0.1,
+            "n_cells": 567,
+            "mean_predicted": 0.04804563,
+            "observed_rate": 0.04441505,
+            "obs_over_pred": 0.924,
+            "obs_over_pred_ci": [
+              0.88,
+              0.971
+            ],
+            "n_observed_windows": 1511
+          },
+          {
+            "bin_lo": 0.1,
+            "bin_hi": 1.01,
+            "n_cells": 29,
+            "mean_predicted": 0.12579284,
+            "observed_rate": 0.13103448,
+            "obs_over_pred": 1.042,
+            "obs_over_pred_ci": [
+              0.922,
+              1.174
+            ],
+            "n_observed_windows": 228
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 1093.3,
+            "observed_windows": 1010,
+            "obs_over_pred": 0.924
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 3745.7,
+            "observed_windows": 3574,
+            "obs_over_pred": 0.954
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 5858.7,
+            "observed_windows": 5785,
+            "obs_over_pred": 0.987
+          }
+        },
+        "calibration_slope": {
+          "slope": 0.975,
+          "intercept": -0.05,
+          "n_bins": 10
+        }
+      },
+      "test_before": {
+        "k": 1.0,
+        "expected_occupancy": 8380.1,
+        "observed_occupancy": 6562,
+        "obs_over_pred": 0.783,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 410,
+            "mean_predicted": 5.9e-07,
+            "observed_rate": 4.205e-05,
+            "obs_over_pred": 71.276,
+            "obs_over_pred_ci": [
+              12.582,
+              403.717
+            ],
+            "n_observed_windows": 1
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 722,
+            "mean_predicted": 1.96e-06,
+            "observed_rate": 0.0,
+            "obs_over_pred": 0.0,
+            "obs_over_pred_ci": [
+              0.0,
+              46.686
+            ],
+            "n_observed_windows": 0
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 124563,
+            "mean_predicted": 9.35e-06,
+            "observed_rate": 2.21e-06,
+            "obs_over_pred": 0.237,
+            "obs_over_pred_ci": [
+              0.146,
+              0.385
+            ],
+            "n_observed_windows": 16
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 72926,
+            "mean_predicted": 1.523e-05,
+            "observed_rate": 1.75e-05,
+            "obs_over_pred": 1.148,
+            "obs_over_pred_ci": [
+              0.915,
+              1.442
+            ],
+            "n_observed_windows": 74
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 23760,
+            "mean_predicted": 5.456e-05,
+            "observed_rate": 4.934e-05,
+            "obs_over_pred": 0.904,
+            "obs_over_pred_ci": [
+              0.713,
+              1.146
+            ],
+            "n_observed_windows": 68
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 12057,
+            "mean_predicted": 0.00018461,
+            "observed_rate": 0.00011583,
+            "obs_over_pred": 0.627,
+            "obs_over_pred_ci": [
+              0.505,
+              0.78
+            ],
+            "n_observed_windows": 81
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 9429,
+            "mean_predicted": 0.00054738,
+            "observed_rate": 0.00048639,
+            "obs_over_pred": 0.889,
+            "obs_over_pred_ci": [
+              0.788,
+              1.002
+            ],
+            "n_observed_windows": 266
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 6628,
+            "mean_predicted": 0.00187541,
+            "observed_rate": 0.00126683,
+            "obs_over_pred": 0.675,
+            "obs_over_pred_ci": [
+              0.618,
+              0.738
+            ],
+            "n_observed_windows": 487
+          },
+          {
+            "bin_lo": 0.003,
+            "bin_hi": 0.01,
+            "n_cells": 5438,
+            "mean_predicted": 0.00556281,
+            "observed_rate": 0.00424218,
+            "obs_over_pred": 0.763,
+            "obs_over_pred_ci": [
+              0.723,
+              0.804
+            ],
+            "n_observed_windows": 1338
+          },
+          {
+            "bin_lo": 0.01,
+            "bin_hi": 0.03,
+            "n_cells": 2382,
+            "mean_predicted": 0.01670669,
+            "observed_rate": 0.0140421,
+            "obs_over_pred": 0.841,
+            "obs_over_pred_ci": [
+              0.804,
+              0.878
+            ],
+            "n_observed_windows": 1940
+          },
+          {
+            "bin_lo": 0.03,
+            "bin_hi": 0.1,
+            "n_cells": 812,
+            "mean_predicted": 0.05093247,
+            "observed_rate": 0.04017326,
+            "obs_over_pred": 0.789,
+            "obs_over_pred_ci": [
+              0.755,
+              0.824
+            ],
+            "n_observed_windows": 1892
+          },
+          {
+            "bin_lo": 0.1,
+            "bin_hi": 1.01,
+            "n_cells": 73,
+            "mean_predicted": 0.13274923,
+            "observed_rate": 0.09423713,
+            "obs_over_pred": 0.71,
+            "obs_over_pred_ci": [
+              0.646,
+              0.779
+            ],
+            "n_observed_windows": 399
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 1399.9,
+            "observed_windows": 1020,
+            "obs_over_pred": 0.729
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 4829.7,
+            "observed_windows": 3871,
+            "obs_over_pred": 0.802
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 7570.9,
+            "observed_windows": 5912,
+            "obs_over_pred": 0.781
+          }
+        },
+        "calibration_slope": {
+          "slope": 1.0,
+          "intercept": -0.104,
+          "n_bins": 10
+        }
+      },
+      "test_after": {
+        "k": 0.7445,
+        "expected_occupancy": 6265.9,
+        "observed_occupancy": 6562,
+        "obs_over_pred": 1.047,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 542,
+            "mean_predicted": 5.4e-07,
+            "observed_rate": 3.181e-05,
+            "obs_over_pred": 58.622,
+            "obs_over_pred_ci": [
+              10.348,
+              332.059
+            ],
+            "n_observed_windows": 1
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 920,
+            "mean_predicted": 1.96e-06,
+            "observed_rate": 1.874e-05,
+            "obs_over_pred": 9.56,
+            "obs_over_pred_ci": [
+              1.688,
+              54.153
+            ],
+            "n_observed_windows": 1
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 162323,
+            "mean_predicted": 7.3e-06,
+            "observed_rate": 4.25e-06,
+            "obs_over_pred": 0.582,
+            "obs_over_pred_ci": [
+              0.427,
+              0.792
+            ],
+            "n_observed_windows": 40
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 42399,
+            "mean_predicted": 1.659e-05,
+            "observed_rate": 2.562e-05,
+            "obs_over_pred": 1.544,
+            "obs_over_pred_ci": [
+              1.207,
+              1.975
+            ],
+            "n_observed_windows": 63
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 19736,
+            "mean_predicted": 5.442e-05,
+            "observed_rate": 6.377e-05,
+            "obs_over_pred": 1.172,
+            "obs_over_pred_ci": [
+              0.932,
+              1.473
+            ],
+            "n_observed_windows": 73
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 11458,
+            "mean_predicted": 0.00018425,
+            "observed_rate": 0.00016552,
+            "obs_over_pred": 0.898,
+            "obs_over_pred_ci": [
+              0.745,
+              1.083
+            ],
+            "n_observed_windows": 110
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 8073,
+            "mean_predicted": 0.00055094,
+            "observed_rate": 0.00064711,
+            "obs_over_pred": 1.175,
+            "obs_over_pred_ci": [
+              1.05,
+              1.314
+            ],
+            "n_observed_windows": 303
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 6517,
+            "mean_predicted": 0.00179961,
+            "observed_rate": 0.00169054,
+            "obs_over_pred": 0.939,
+            "obs_over_pred_ci": [
+              0.869,
+              1.015
+            ],
+            "n_observed_windows": 639
+          },
+          {
+            "bin_lo": 0.003,
+            "bin_hi": 0.01,
+            "n_cells": 4809,
+            "mean_predicted": 0.00540422,
+            "observed_rate": 0.00559296,
+            "obs_over_pred": 1.035,
+            "obs_over_pred_ci": [
+              0.985,
+              1.087
+            ],
+            "n_observed_windows": 1560
+          },
+          {
+            "bin_lo": 0.01,
+            "bin_hi": 0.03,
+            "n_cells": 1827,
+            "mean_predicted": 0.01636722,
+            "observed_rate": 0.01830776,
+            "obs_over_pred": 1.119,
+            "obs_over_pred_ci": [
+              1.07,
+              1.169
+            ],
+            "n_observed_windows": 1940
+          },
+          {
+            "bin_lo": 0.03,
+            "bin_hi": 0.1,
+            "n_cells": 567,
+            "mean_predicted": 0.04804563,
+            "observed_rate": 0.04953476,
+            "obs_over_pred": 1.031,
+            "obs_over_pred_ci": [
+              0.983,
+              1.081
+            ],
+            "n_observed_windows": 1629
+          },
+          {
+            "bin_lo": 0.1,
+            "bin_hi": 1.01,
+            "n_cells": 29,
+            "mean_predicted": 0.12579284,
+            "observed_rate": 0.12068966,
+            "obs_over_pred": 0.959,
+            "obs_over_pred_ci": [
+              0.842,
+              1.09
+            ],
+            "n_observed_windows": 203
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 1056.8,
+            "observed_windows": 1020,
+            "obs_over_pred": 0.965
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 3620.9,
+            "observed_windows": 3871,
+            "obs_over_pred": 1.069
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 5663.4,
+            "observed_windows": 5912,
+            "obs_over_pred": 1.044
+          }
+        },
+        "calibration_slope": {
+          "slope": 1.002,
+          "intercept": 0.027,
+          "n_bins": 10
+        }
+      },
+      "full_model": {
+        "occupancy_obs_over_pred": 1.383,
+        "count_obs_over_pred": 1.062,
+        "n_raw_events": 8779,
+        "n_occupied_cell_windows": 6562,
+        "expected_events_in_period": 9323.7
+      }
+    },
+    "M6": {
+      "mag_threshold": 6.0,
+      "field_cfg": {
+        "cat_min_mag": 5.5,
+        "years_back": 130.0,
+        "floor": 0.03,
+        "note": "VAL IG 4.710 / TEST Top1% 65.7 IG 4.802"
+      },
+      "n_source_events": 25692,
+      "kernel_weights": [
+        0.26,
+        0.531,
+        0.113,
+        0.035,
+        0.011,
+        0.0,
+        0.0,
+        0.05
+      ],
+      "k": 0.8276,
+      "validate_before": {
+        "k": 1.0,
+        "expected_occupancy": 733.3,
+        "observed_occupancy": 607,
+        "obs_over_pred": 0.828,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 153212,
+            "mean_predicted": 8e-07,
+            "observed_rate": 4.4e-07,
+            "obs_over_pred": 0.546,
+            "obs_over_pred_ci": [
+              0.212,
+              1.403
+            ],
+            "n_observed_windows": 4
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 49931,
+            "mean_predicted": 1.63e-06,
+            "observed_rate": 1.67e-06,
+            "obs_over_pred": 1.022,
+            "obs_over_pred_ci": [
+              0.436,
+              2.392
+            ],
+            "n_observed_windows": 5
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 20758,
+            "mean_predicted": 5.34e-06,
+            "observed_rate": 4.01e-06,
+            "obs_over_pred": 0.752,
+            "obs_over_pred_ci": [
+              0.321,
+              1.761
+            ],
+            "n_observed_windows": 5
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 10726,
+            "mean_predicted": 1.692e-05,
+            "observed_rate": 1.398e-05,
+            "obs_over_pred": 0.827,
+            "obs_over_pred_ci": [
+              0.435,
+              1.571
+            ],
+            "n_observed_windows": 9
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 9791,
+            "mean_predicted": 5.583e-05,
+            "observed_rate": 3.915e-05,
+            "obs_over_pred": 0.701,
+            "obs_over_pred_ci": [
+              0.467,
+              1.052
+            ],
+            "n_observed_windows": 23
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 6109,
+            "mean_predicted": 0.00018738,
+            "observed_rate": 0.00013914,
+            "obs_over_pred": 0.743,
+            "obs_over_pred_ci": [
+              0.565,
+              0.976
+            ],
+            "n_observed_windows": 51
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 5197,
+            "mean_predicted": 0.00054741,
+            "observed_rate": 0.00042974,
+            "obs_over_pred": 0.785,
+            "obs_over_pred_ci": [
+              0.663,
+              0.93
+            ],
+            "n_observed_windows": 134
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 2127,
+            "mean_predicted": 0.00164583,
+            "observed_rate": 0.00138693,
+            "obs_over_pred": 0.843,
+            "obs_over_pred_ci": [
+              0.727,
+              0.976
+            ],
+            "n_observed_windows": 177
+          },
+          {
+            "bin_lo": 0.003,
+            "bin_hi": 0.01,
+            "n_cells": 638,
+            "mean_predicted": 0.00487129,
+            "observed_rate": 0.00420585,
+            "obs_over_pred": 0.863,
+            "obs_over_pred_ci": [
+              0.74,
+              1.007
+            ],
+            "n_observed_windows": 161
+          },
+          {
+            "bin_lo": 0.01,
+            "bin_hi": 0.03,
+            "n_cells": 45,
+            "mean_predicted": 0.01290539,
+            "observed_rate": 0.01407407,
+            "obs_over_pred": 1.091,
+            "obs_over_pred_ci": [
+              0.796,
+              1.492
+            ],
+            "n_observed_windows": 38
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 122.1,
+            "observed_windows": 116,
+            "obs_over_pred": 0.95
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 417.7,
+            "observed_windows": 366,
+            "obs_over_pred": 0.876
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 663.0,
+            "observed_windows": 555,
+            "obs_over_pred": 0.837
+          }
+        },
+        "calibration_slope": {
+          "slope": 1.038,
+          "intercept": 0.031,
+          "n_bins": 9
+        }
+      },
+      "validate_after": {
+        "k": 0.8276,
+        "expected_occupancy": 607.0,
+        "observed_occupancy": 607,
+        "obs_over_pred": 1.0,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 167702,
+            "mean_predicted": 6.8e-07,
+            "observed_rate": 4e-07,
+            "obs_over_pred": 0.583,
+            "obs_over_pred_ci": [
+              0.227,
+              1.499
+            ],
+            "n_observed_windows": 4
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 39818,
+            "mean_predicted": 1.67e-06,
+            "observed_rate": 2.09e-06,
+            "obs_over_pred": 1.253,
+            "obs_over_pred_ci": [
+              0.535,
+              2.934
+            ],
+            "n_observed_windows": 5
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 18672,
+            "mean_predicted": 5.44e-06,
+            "observed_rate": 6.25e-06,
+            "obs_over_pred": 1.149,
+            "obs_over_pred_ci": [
+              0.556,
+              2.371
+            ],
+            "n_observed_windows": 7
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 9392,
+            "mean_predicted": 1.672e-05,
+            "observed_rate": 2.129e-05,
+            "obs_over_pred": 1.274,
+            "obs_over_pred_ci": [
+              0.729,
+              2.227
+            ],
+            "n_observed_windows": 12
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 9797,
+            "mean_predicted": 5.313e-05,
+            "observed_rate": 4.083e-05,
+            "obs_over_pred": 0.769,
+            "obs_over_pred_ci": [
+              0.516,
+              1.144
+            ],
+            "n_observed_windows": 24
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 6124,
+            "mean_predicted": 0.000187,
+            "observed_rate": 0.00017962,
+            "obs_over_pred": 0.961,
+            "obs_over_pred_ci": [
+              0.755,
+              1.222
+            ],
+            "n_observed_windows": 66
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 4639,
+            "mean_predicted": 0.0005465,
+            "observed_rate": 0.00048143,
+            "obs_over_pred": 0.881,
+            "obs_over_pred_ci": [
+              0.744,
+              1.043
+            ],
+            "n_observed_windows": 134
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 1773,
+            "mean_predicted": 0.00162312,
+            "observed_rate": 0.00166385,
+            "obs_over_pred": 1.025,
+            "obs_over_pred_ci": [
+              0.885,
+              1.187
+            ],
+            "n_observed_windows": 177
+          },
+          {
+            "bin_lo": 0.003,
+            "bin_hi": 0.01,
+            "n_cells": 493,
+            "mean_predicted": 0.00471936,
+            "observed_rate": 0.00540906,
+            "obs_over_pred": 1.146,
+            "obs_over_pred_ci": [
+              0.982,
+              1.337
+            ],
+            "n_observed_windows": 160
+          },
+          {
+            "bin_lo": 0.01,
+            "bin_hi": 0.03,
+            "n_cells": 22,
+            "mean_predicted": 0.01236187,
+            "observed_rate": 0.01363636,
+            "obs_over_pred": 1.103,
+            "obs_over_pred_ci": [
+              0.699,
+              1.735
+            ],
+            "n_observed_windows": 18
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 101.2,
+            "observed_windows": 116,
+            "obs_over_pred": 1.147
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 345.8,
+            "observed_windows": 366,
+            "obs_over_pred": 1.058
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 548.9,
+            "observed_windows": 555,
+            "obs_over_pred": 1.011
+          }
+        },
+        "calibration_slope": {
+          "slope": 1.031,
+          "intercept": 0.099,
+          "n_bins": 9
+        }
+      },
+      "test_before": {
+        "k": 1.0,
+        "expected_occupancy": 708.8,
+        "observed_occupancy": 574,
+        "obs_over_pred": 0.81,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 153212,
+            "mean_predicted": 8e-07,
+            "observed_rate": 3.4e-07,
+            "obs_over_pred": 0.423,
+            "obs_over_pred_ci": [
+              0.144,
+              1.245
+            ],
+            "n_observed_windows": 3
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 49931,
+            "mean_predicted": 1.63e-06,
+            "observed_rate": 1.38e-06,
+            "obs_over_pred": 0.846,
+            "obs_over_pred_ci": [
+              0.329,
+              2.174
+            ],
+            "n_observed_windows": 4
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 20758,
+            "mean_predicted": 5.34e-06,
+            "observed_rate": 4.98e-06,
+            "obs_over_pred": 0.934,
+            "obs_over_pred_ci": [
+              0.428,
+              2.038
+            ],
+            "n_observed_windows": 6
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 10726,
+            "mean_predicted": 1.692e-05,
+            "observed_rate": 1.447e-05,
+            "obs_over_pred": 0.855,
+            "obs_over_pred_ci": [
+              0.45,
+              1.625
+            ],
+            "n_observed_windows": 9
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 9791,
+            "mean_predicted": 5.583e-05,
+            "observed_rate": 4.755e-05,
+            "obs_over_pred": 0.852,
+            "obs_over_pred_ci": [
+              0.585,
+              1.239
+            ],
+            "n_observed_windows": 27
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 6109,
+            "mean_predicted": 0.00018738,
+            "observed_rate": 0.00010442,
+            "obs_over_pred": 0.557,
+            "obs_over_pred_ci": [
+              0.404,
+              0.768
+            ],
+            "n_observed_windows": 37
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 5197,
+            "mean_predicted": 0.00054741,
+            "observed_rate": 0.0003583,
+            "obs_over_pred": 0.655,
+            "obs_over_pred_ci": [
+              0.542,
+              0.79
+            ],
+            "n_observed_windows": 108
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 2127,
+            "mean_predicted": 0.00164583,
+            "observed_rate": 0.0014996,
+            "obs_over_pred": 0.911,
+            "obs_over_pred_ci": [
+              0.789,
+              1.052
+            ],
+            "n_observed_windows": 185
+          },
+          {
+            "bin_lo": 0.003,
+            "bin_hi": 0.01,
+            "n_cells": 638,
+            "mean_predicted": 0.00487129,
+            "observed_rate": 0.004486,
+            "obs_over_pred": 0.921,
+            "obs_over_pred_ci": [
+              0.791,
+              1.072
+            ],
+            "n_observed_windows": 166
+          },
+          {
+            "bin_lo": 0.01,
+            "bin_hi": 0.03,
+            "n_cells": 45,
+            "mean_predicted": 0.01290539,
+            "observed_rate": 0.01111111,
+            "obs_over_pred": 0.861,
+            "obs_over_pred_ci": [
+              0.6,
+              1.233
+            ],
+            "n_observed_windows": 29
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 118.1,
+            "observed_windows": 106,
+            "obs_over_pred": 0.898
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 403.8,
+            "observed_windows": 369,
+            "obs_over_pred": 0.914
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 640.9,
+            "observed_windows": 524,
+            "obs_over_pred": 0.818
+          }
+        },
+        "calibration_slope": {
+          "slope": 1.056,
+          "intercept": 0.079,
+          "n_bins": 8
+        }
+      },
+      "test_after": {
+        "k": 0.8276,
+        "expected_occupancy": 586.8,
+        "observed_occupancy": 574,
+        "obs_over_pred": 0.978,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 167702,
+            "mean_predicted": 6.8e-07,
+            "observed_rate": 4.1e-07,
+            "obs_over_pred": 0.603,
+            "obs_over_pred_ci": [
+              0.235,
+              1.551
+            ],
+            "n_observed_windows": 4
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 39818,
+            "mean_predicted": 1.67e-06,
+            "observed_rate": 1.3e-06,
+            "obs_over_pred": 0.778,
+            "obs_over_pred_ci": [
+              0.265,
+              2.288
+            ],
+            "n_observed_windows": 3
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 18672,
+            "mean_predicted": 5.44e-06,
+            "observed_rate": 6.46e-06,
+            "obs_over_pred": 1.188,
+            "obs_over_pred_ci": [
+              0.576,
+              2.453
+            ],
+            "n_observed_windows": 7
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 9392,
+            "mean_predicted": 1.672e-05,
+            "observed_rate": 1.836e-05,
+            "obs_over_pred": 1.098,
+            "obs_over_pred_ci": [
+              0.597,
+              2.022
+            ],
+            "n_observed_windows": 10
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 9797,
+            "mean_predicted": 5.313e-05,
+            "observed_rate": 4.576e-05,
+            "obs_over_pred": 0.861,
+            "obs_over_pred_ci": [
+              0.588,
+              1.262
+            ],
+            "n_observed_windows": 26
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 6124,
+            "mean_predicted": 0.000187,
+            "observed_rate": 0.0001464,
+            "obs_over_pred": 0.783,
+            "obs_over_pred_ci": [
+              0.597,
+              1.027
+            ],
+            "n_observed_windows": 52
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 4639,
+            "mean_predicted": 0.0005465,
+            "observed_rate": 0.00044228,
+            "obs_over_pred": 0.809,
+            "obs_over_pred_ci": [
+              0.676,
+              0.968
+            ],
+            "n_observed_windows": 119
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 1773,
+            "mean_predicted": 0.00162312,
+            "observed_rate": 0.00180874,
+            "obs_over_pred": 1.114,
+            "obs_over_pred_ci": [
+              0.965,
+              1.286
+            ],
+            "n_observed_windows": 186
+          },
+          {
+            "bin_lo": 0.003,
+            "bin_hi": 0.01,
+            "n_cells": 493,
+            "mean_predicted": 0.00471936,
+            "observed_rate": 0.00517591,
+            "obs_over_pred": 1.097,
+            "obs_over_pred_ci": [
+              0.934,
+              1.288
+            ],
+            "n_observed_windows": 148
+          },
+          {
+            "bin_lo": 0.01,
+            "bin_hi": 0.03,
+            "n_cells": 22,
+            "mean_predicted": 0.01236187,
+            "observed_rate": 0.01489028,
+            "obs_over_pred": 1.205,
+            "obs_over_pred_ci": [
+              0.773,
+              1.872
+            ],
+            "n_observed_windows": 19
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 97.8,
+            "observed_windows": 106,
+            "obs_over_pred": 1.084
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 334.3,
+            "observed_windows": 369,
+            "obs_over_pred": 1.104
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 530.6,
+            "observed_windows": 524,
+            "obs_over_pred": 0.988
+          }
+        },
+        "calibration_slope": {
+          "slope": 1.061,
+          "intercept": 0.177,
+          "n_bins": 8
+        }
+      },
+      "full_model": {
+        "occupancy_obs_over_pred": 1.372,
+        "count_obs_over_pred": 1.248,
+        "n_raw_events": 633,
+        "n_occupied_cell_windows": 574,
+        "expected_events_in_period": 789.8
+      }
+    },
+    "M7": {
+      "mag_threshold": 7.0,
+      "field_cfg": {
+        "cat_min_mag": 6.0,
+        "years_back": 130.0,
+        "floor": 0.02,
+        "note": "VAL IG 4.439 / TEST Top1% 60.9 IG 4.428；地板 0.02 而非 0：cost 仅 −0.024 VAL IG（噪声内），但消除了 50441 个（19.5%）零概率格点"
+      },
+      "n_source_events": 12810,
+      "kernel_weights": [
+        0.254,
+        0.327,
+        0.233,
+        0.106,
+        0.024,
+        0.0,
+        0.0,
+        0.056
+      ],
+      "k": 0.8064,
+      "validate_before": {
+        "k": 1.0,
+        "expected_occupancy": 74.4,
+        "observed_occupancy": 60,
+        "obs_over_pred": 0.806,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 52159,
+            "mean_predicted": 3.2e-07,
+            "observed_rate": 0.0,
+            "obs_over_pred": 0.0,
+            "obs_over_pred_ci": [
+              0.0,
+              3.824
+            ],
+            "n_observed_windows": 0
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 11702,
+            "mean_predicted": 1.75e-06,
+            "observed_rate": 2.85e-06,
+            "obs_over_pred": 1.624,
+            "obs_over_pred_ci": [
+              0.445,
+              5.923
+            ],
+            "n_observed_windows": 2
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 9345,
+            "mean_predicted": 5.93e-06,
+            "observed_rate": 3.57e-06,
+            "obs_over_pred": 0.601,
+            "obs_over_pred_ci": [
+              0.165,
+              2.193
+            ],
+            "n_observed_windows": 2
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 6185,
+            "mean_predicted": 1.721e-05,
+            "observed_rate": 2.156e-05,
+            "obs_over_pred": 1.253,
+            "obs_over_pred_ci": [
+              0.635,
+              2.472
+            ],
+            "n_observed_windows": 8
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 5521,
+            "mean_predicted": 5.623e-05,
+            "observed_rate": 4.528e-05,
+            "obs_over_pred": 0.805,
+            "obs_over_pred_ci": [
+              0.488,
+              1.329
+            ],
+            "n_observed_windows": 15
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 2358,
+            "mean_predicted": 0.00016316,
+            "observed_rate": 0.00013429,
+            "obs_over_pred": 0.823,
+            "obs_over_pred_ci": [
+              0.527,
+              1.286
+            ],
+            "n_observed_windows": 19
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 583,
+            "mean_predicted": 0.00048835,
+            "observed_rate": 0.00031447,
+            "obs_over_pred": 0.644,
+            "obs_over_pred_ci": [
+              0.36,
+              1.153
+            ],
+            "n_observed_windows": 11
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 40,
+            "mean_predicted": 0.00128111,
+            "observed_rate": 0.00125,
+            "obs_over_pred": 0.976,
+            "obs_over_pred_ci": [
+              0.332,
+              2.864
+            ],
+            "n_observed_windows": 3
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 11.9,
+            "observed_windows": 12,
+            "obs_over_pred": 1.008
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 40.8,
+            "observed_windows": 28,
+            "obs_over_pred": 0.687
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 67.1,
+            "observed_windows": 55,
+            "obs_over_pred": 0.82
+          }
+        },
+        "calibration_slope": {
+          "slope": 0.837,
+          "intercept": -0.727,
+          "n_bins": 4
+        }
+      },
+      "validate_after": {
+        "k": 0.8064,
+        "expected_occupancy": 60.0,
+        "observed_occupancy": 60,
+        "obs_over_pred": 1.0,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 46507,
+            "mean_predicted": 3.3e-07,
+            "observed_rate": 3.6e-07,
+            "obs_over_pred": 1.084,
+            "obs_over_pred_ci": [
+              0.191,
+              6.142
+            ],
+            "n_observed_windows": 1
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 10714,
+            "mean_predicted": 1.79e-06,
+            "observed_rate": 1.56e-06,
+            "obs_over_pred": 0.869,
+            "obs_over_pred_ci": [
+              0.153,
+              4.923
+            ],
+            "n_observed_windows": 1
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 8954,
+            "mean_predicted": 5.96e-06,
+            "observed_rate": 5.58e-06,
+            "obs_over_pred": 0.936,
+            "obs_over_pred_ci": [
+              0.318,
+              2.753
+            ],
+            "n_observed_windows": 3
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 5365,
+            "mean_predicted": 1.709e-05,
+            "observed_rate": 3.107e-05,
+            "obs_over_pred": 1.817,
+            "obs_over_pred_ci": [
+              0.987,
+              3.345
+            ],
+            "n_observed_windows": 10
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 5505,
+            "mean_predicted": 5.364e-05,
+            "observed_rate": 5.752e-05,
+            "obs_over_pred": 1.072,
+            "obs_over_pred_ci": [
+              0.687,
+              1.675
+            ],
+            "n_observed_windows": 19
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 1820,
+            "mean_predicted": 0.00016255,
+            "observed_rate": 0.00011905,
+            "obs_over_pred": 0.732,
+            "obs_over_pred_ci": [
+              0.428,
+              1.253
+            ],
+            "n_observed_windows": 13
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 419,
+            "mean_predicted": 0.00047779,
+            "observed_rate": 0.00047733,
+            "obs_over_pred": 0.999,
+            "obs_over_pred_ci": [
+              0.572,
+              1.746
+            ],
+            "n_observed_windows": 12
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 9.6,
+            "observed_windows": 12,
+            "obs_over_pred": 1.25
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 32.9,
+            "observed_windows": 28,
+            "obs_over_pred": 0.851
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 54.1,
+            "observed_windows": 55,
+            "obs_over_pred": 1.017
+          }
+        },
+        "calibration_slope": {
+          "slope": 0.814,
+          "intercept": -0.723,
+          "n_bins": 4
+        }
+      },
+      "test_before": {
+        "k": 1.0,
+        "expected_occupancy": 71.9,
+        "observed_occupancy": 66,
+        "obs_over_pred": 0.918,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 52159,
+            "mean_predicted": 3.2e-07,
+            "observed_rate": 6.6e-07,
+            "obs_over_pred": 2.059,
+            "obs_over_pred_ci": [
+              0.565,
+              7.51
+            ],
+            "n_observed_windows": 2
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 11702,
+            "mean_predicted": 1.75e-06,
+            "observed_rate": 1.47e-06,
+            "obs_over_pred": 0.84,
+            "obs_over_pred_ci": [
+              0.148,
+              4.759
+            ],
+            "n_observed_windows": 1
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 9345,
+            "mean_predicted": 5.93e-06,
+            "observed_rate": 9.22e-06,
+            "obs_over_pred": 1.555,
+            "obs_over_pred_ci": [
+              0.664,
+              3.641
+            ],
+            "n_observed_windows": 5
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 6185,
+            "mean_predicted": 1.721e-05,
+            "observed_rate": 5.58e-06,
+            "obs_over_pred": 0.324,
+            "obs_over_pred_ci": [
+              0.089,
+              1.181
+            ],
+            "n_observed_windows": 2
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 5521,
+            "mean_predicted": 5.623e-05,
+            "observed_rate": 4.684e-05,
+            "obs_over_pred": 0.833,
+            "obs_over_pred_ci": [
+              0.505,
+              1.375
+            ],
+            "n_observed_windows": 15
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 2358,
+            "mean_predicted": 0.00016316,
+            "observed_rate": 0.00013893,
+            "obs_over_pred": 0.851,
+            "obs_over_pred_ci": [
+              0.545,
+              1.33
+            ],
+            "n_observed_windows": 19
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 583,
+            "mean_predicted": 0.00048835,
+            "observed_rate": 0.00053232,
+            "obs_over_pred": 1.09,
+            "obs_over_pred_ci": [
+              0.69,
+              1.723
+            ],
+            "n_observed_windows": 18
+          },
+          {
+            "bin_lo": 0.001,
+            "bin_hi": 0.003,
+            "n_cells": 40,
+            "mean_predicted": 0.00128111,
+            "observed_rate": 0.00172414,
+            "obs_over_pred": 1.346,
+            "obs_over_pred_ci": [
+              0.524,
+              3.454
+            ],
+            "n_observed_windows": 4
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 11.5,
+            "observed_windows": 16,
+            "obs_over_pred": 1.391
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 39.4,
+            "observed_windows": 41,
+            "obs_over_pred": 1.04
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 64.9,
+            "observed_windows": 58,
+            "obs_over_pred": 0.894
+          }
+        },
+        "calibration_slope": {
+          "slope": 0.965,
+          "intercept": -0.151,
+          "n_bins": 4
+        }
+      },
+      "test_after": {
+        "k": 0.8064,
+        "expected_occupancy": 58.0,
+        "observed_occupancy": 66,
+        "obs_over_pred": 1.138,
+        "bins": [
+          {
+            "bin_lo": 1e-07,
+            "bin_hi": 1e-06,
+            "n_cells": 46507,
+            "mean_predicted": 3.3e-07,
+            "observed_rate": 1.11e-06,
+            "obs_over_pred": 3.365,
+            "obs_over_pred_ci": [
+              1.144,
+              9.894
+            ],
+            "n_observed_windows": 3
+          },
+          {
+            "bin_lo": 1e-06,
+            "bin_hi": 3e-06,
+            "n_cells": 10714,
+            "mean_predicted": 1.79e-06,
+            "observed_rate": 0.0,
+            "obs_over_pred": 0.0,
+            "obs_over_pred_ci": [
+              0.0,
+              3.454
+            ],
+            "n_observed_windows": 0
+          },
+          {
+            "bin_lo": 3e-06,
+            "bin_hi": 1e-05,
+            "n_cells": 8954,
+            "mean_predicted": 5.96e-06,
+            "observed_rate": 9.63e-06,
+            "obs_over_pred": 1.614,
+            "obs_over_pred_ci": [
+              0.689,
+              3.779
+            ],
+            "n_observed_windows": 5
+          },
+          {
+            "bin_lo": 1e-05,
+            "bin_hi": 3e-05,
+            "n_cells": 5365,
+            "mean_predicted": 1.709e-05,
+            "observed_rate": 1.607e-05,
+            "obs_over_pred": 0.94,
+            "obs_over_pred_ci": [
+              0.401,
+              2.201
+            ],
+            "n_observed_windows": 5
+          },
+          {
+            "bin_lo": 3e-05,
+            "bin_hi": 0.0001,
+            "n_cells": 5505,
+            "mean_predicted": 5.364e-05,
+            "observed_rate": 5.011e-05,
+            "obs_over_pred": 0.934,
+            "obs_over_pred_ci": [
+              0.575,
+              1.518
+            ],
+            "n_observed_windows": 16
+          },
+          {
+            "bin_lo": 0.0001,
+            "bin_hi": 0.0003,
+            "n_cells": 1820,
+            "mean_predicted": 0.00016255,
+            "observed_rate": 0.00018947,
+            "obs_over_pred": 1.166,
+            "obs_over_pred_ci": [
+              0.755,
+              1.8
+            ],
+            "n_observed_windows": 20
+          },
+          {
+            "bin_lo": 0.0003,
+            "bin_hi": 0.001,
+            "n_cells": 419,
+            "mean_predicted": 0.00047779,
+            "observed_rate": 0.00061723,
+            "obs_over_pred": 1.292,
+            "obs_over_pred_ci": [
+              0.783,
+              2.131
+            ],
+            "n_observed_windows": 15
+          }
+        ],
+        "top_slices": {
+          "0pct": {
+            "frac": 0.001,
+            "n_cells": 259,
+            "expected_windows": 9.3,
+            "observed_windows": 16,
+            "obs_over_pred": 1.725
+          },
+          "1pct": {
+            "frac": 0.01,
+            "n_cells": 2592,
+            "expected_windows": 31.8,
+            "observed_windows": 41,
+            "obs_over_pred": 1.29
+          },
+          "5pct": {
+            "frac": 0.05,
+            "n_cells": 12960,
+            "expected_windows": 52.3,
+            "observed_windows": 58,
+            "obs_over_pred": 1.109
+          }
+        },
+        "calibration_slope": {
+          "slope": 1.019,
+          "intercept": 0.131,
+          "n_bins": 5
+        }
+      },
+      "full_model": {
+        "occupancy_obs_over_pred": 1.211,
+        "count_obs_over_pred": 1.159,
+        "n_raw_events": 69,
+        "n_occupied_cell_windows": 66,
+        "expected_events_in_period": 79.9
+      }
+    }
+  }
+}

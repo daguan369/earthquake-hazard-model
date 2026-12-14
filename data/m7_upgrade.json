@@ -1,0 +1,353 @@
+{
+  "protocol": {
+    "grid_build_end": 2013.0,
+    "tune": [
+      2013.0,
+      2017.0
+    ],
+    "validate": [
+      2017.0,
+      2022.0
+    ],
+    "test": [
+      2022.0,
+      2026.85
+    ],
+    "target_mag": 7.0,
+    "note": "选模只在 VALIDATE; TEST 只用于最终报告。bootstrap 衡量 n=69 的统计噪声。"
+  },
+  "candidates": {
+    "base": {
+      "cat_min_mag": 6.0,
+      "window_years": 30.0,
+      "mmax_gate": false,
+      "n_source_events": 4808,
+      "mass_removed_by_gate": 0.0,
+      "weights": [
+        0.016,
+        0.532,
+        0.11,
+        0.036,
+        0.2,
+        0.0,
+        0.0,
+        0.107
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 50.0,
+        "top5pct_capture": 87.09677419354838,
+        "info_gain_bits": 4.232863377576743,
+        "molchan_alpha": 0.9565737629430506
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 53.62318840579711,
+        "top5pct_capture": 84.05797101449275,
+        "info_gain_bits": 4.21783093801275,
+        "molchan_alpha": 0.943127404276257
+      },
+      "test_bootstrap": {
+        "top1pct_ci95": [
+          42.03,
+          65.25
+        ],
+        "info_gain_ci95": [
+          3.441,
+          4.906
+        ]
+      }
+    },
+    "m6_60": {
+      "cat_min_mag": 6.0,
+      "window_years": 60.0,
+      "mmax_gate": false,
+      "n_source_events": 8349,
+      "mass_removed_by_gate": 0.0,
+      "weights": [
+        0.138,
+        0.456,
+        0.151,
+        0.068,
+        0.118,
+        0.0,
+        0.0,
+        0.07
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 48.38709677419355,
+        "top5pct_capture": 90.32258064516128,
+        "info_gain_bits": 4.411212369070745,
+        "molchan_alpha": 0.9633567303863003
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 56.52173913043478,
+        "top5pct_capture": 85.5072463768116,
+        "info_gain_bits": 4.348802024951784,
+        "molchan_alpha": 0.950172213276078
+      }
+    },
+    "m6_100": {
+      "cat_min_mag": 6.0,
+      "window_years": 100.0,
+      "mmax_gate": false,
+      "n_source_events": 12302,
+      "mass_removed_by_gate": 0.0,
+      "weights": [
+        0.245,
+        0.344,
+        0.202,
+        0.123,
+        0.034,
+        0.0,
+        0.0,
+        0.052
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 48.38709677419355,
+        "top5pct_capture": 91.93548387096774,
+        "info_gain_bits": 4.4541918499865485,
+        "molchan_alpha": 0.9645620519713262
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 60.86956521739131,
+        "top5pct_capture": 86.95652173913044,
+        "info_gain_bits": 4.429192947029282,
+        "molchan_alpha": 0.9537149422973699
+      },
+      "test_bootstrap": {
+        "top1pct_ci95": [
+          49.28,
+          72.46
+        ],
+        "info_gain_ci95": [
+          3.642,
+          5.077
+        ]
+      }
+    },
+    "m6_126": {
+      "cat_min_mag": 6.0,
+      "window_years": 126.0,
+      "mmax_gate": false,
+      "n_source_events": 12810,
+      "mass_removed_by_gate": 0.0,
+      "weights": [
+        0.244,
+        0.359,
+        0.2,
+        0.102,
+        0.044,
+        0.0,
+        0.0,
+        0.052
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 46.774193548387096,
+        "top5pct_capture": 91.93548387096774,
+        "info_gain_bits": 4.460317861249189,
+        "molchan_alpha": 0.9647379032258064
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 60.86956521739131,
+        "top5pct_capture": 86.95652173913044,
+        "info_gain_bits": 4.427269572512957,
+        "molchan_alpha": 0.9532213947038827
+      }
+    },
+    "m6_150": {
+      "cat_min_mag": 6.0,
+      "window_years": 150.0,
+      "mmax_gate": false,
+      "n_source_events": 12810,
+      "mass_removed_by_gate": 0.0,
+      "weights": [
+        0.244,
+        0.359,
+        0.2,
+        0.102,
+        0.044,
+        0.0,
+        0.0,
+        0.052
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 46.774193548387096,
+        "top5pct_capture": 91.93548387096774,
+        "info_gain_bits": 4.460317861249189,
+        "molchan_alpha": 0.9647379032258064
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 60.86956521739131,
+        "top5pct_capture": 86.95652173913044,
+        "info_gain_bits": 4.427269572512957,
+        "molchan_alpha": 0.9532213947038827
+      }
+    },
+    "m65_60": {
+      "cat_min_mag": 6.5,
+      "window_years": 60.0,
+      "mmax_gate": false,
+      "n_source_events": 2504,
+      "mass_removed_by_gate": 0.0,
+      "weights": [
+        0.116,
+        0.099,
+        0.118,
+        0.377,
+        0.032,
+        0.0,
+        0.0,
+        0.258
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 45.16129032258064,
+        "top5pct_capture": 88.70967741935483,
+        "info_gain_bits": 4.160845505056343,
+        "molchan_alpha": 0.9544464979091996
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 57.971014492753625,
+        "top5pct_capture": 82.6086956521739,
+        "info_gain_bits": 4.265586809025832,
+        "molchan_alpha": 0.9433024691358025
+      }
+    },
+    "m5_60": {
+      "cat_min_mag": 5.5,
+      "window_years": 60.0,
+      "mmax_gate": false,
+      "n_source_events": 21231,
+      "mass_removed_by_gate": 0.0,
+      "weights": [
+        0.184,
+        0.474,
+        0.184,
+        0.089,
+        0.026,
+        0.0,
+        0.0,
+        0.044
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 43.54838709677419,
+        "top5pct_capture": 88.70967741935483,
+        "info_gain_bits": 4.3469843307147515,
+        "molchan_alpha": 0.9636206317204301
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 57.971014492753625,
+        "top5pct_capture": 85.5072463768116,
+        "info_gain_bits": 4.381733199774526,
+        "molchan_alpha": 0.9519866590624441
+      }
+    },
+    "m7_126": {
+      "cat_min_mag": 7.0,
+      "window_years": 126.0,
+      "mmax_gate": false,
+      "n_source_events": 1438,
+      "mass_removed_by_gate": 0.0,
+      "weights": [
+        0.06,
+        0.025,
+        0.171,
+        0.291,
+        0.166,
+        0.0,
+        0.0,
+        0.287
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 45.16129032258064,
+        "top5pct_capture": 85.48387096774194,
+        "info_gain_bits": 4.122322403281398,
+        "molchan_alpha": 0.9552093911788132
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 55.072463768115945,
+        "top5pct_capture": 76.81159420289855,
+        "info_gain_bits": 3.964718805283401,
+        "molchan_alpha": 0.9351314524065127
+      }
+    },
+    "base+g": {
+      "cat_min_mag": 6.0,
+      "window_years": 30.0,
+      "mmax_gate": true,
+      "n_source_events": 4808,
+      "mass_removed_by_gate": 0.0135,
+      "weights": [
+        0.016,
+        0.532,
+        0.11,
+        0.036,
+        0.2,
+        0.0,
+        0.0,
+        0.107
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 50.0,
+        "top5pct_capture": 87.09677419354838,
+        "info_gain_bits": 4.252536381170369,
+        "molchan_alpha": 0.9574595529669454
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 53.62318840579711,
+        "top5pct_capture": 84.05797101449275,
+        "info_gain_bits": 4.237503941606386,
+        "molchan_alpha": 0.945238470656647
+      }
+    },
+    "m6_126+g": {
+      "cat_min_mag": 6.0,
+      "window_years": 126.0,
+      "mmax_gate": true,
+      "n_source_events": 12810,
+      "mass_removed_by_gate": 0.0111,
+      "weights": [
+        0.244,
+        0.359,
+        0.2,
+        0.102,
+        0.044,
+        0.0,
+        0.0,
+        0.052
+      ],
+      "validate": {
+        "n_events": 62,
+        "top1pct_capture": 46.774193548387096,
+        "top5pct_capture": 93.54838709677419,
+        "info_gain_bits": 4.476385599612131,
+        "molchan_alpha": 0.9652327882317802
+      },
+      "test": {
+        "n_events": 69,
+        "top1pct_capture": 60.86956521739131,
+        "top5pct_capture": 86.95652173913044,
+        "info_gain_bits": 4.443337310875896,
+        "molchan_alpha": 0.9544495884773663
+      }
+    }
+  },
+  "selected": "m6_100",
+  "selection_rule": "max(IG_validate + 0.02 × Top1%_validate)"
+}

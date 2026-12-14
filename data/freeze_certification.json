@@ -1,0 +1,386 @@
+{
+ "generated_at": "2026-12-14T08:41:49+00:00",
+ "n_checks": 63,
+ "n_failed": 0,
+ "verdict": "PASS",
+ "checks": [
+  {
+   "layer": "A数据源",
+   "name": "事件数 > 200000",
+   "pass": true,
+   "detail": "207027 事件"
+  },
+  {
+   "layer": "A数据源",
+   "name": "时间覆盖 1900–至今",
+   "pass": true,
+   "detail": "1900.01–2026.95"
+  },
+  {
+   "layer": "A数据源",
+   "name": "无 NaN / inf",
+   "pass": true,
+   "detail": "lat/lon/mag/depth 全部有限"
+  },
+  {
+   "layer": "A数据源",
+   "name": "经纬度范围合法",
+   "pass": true,
+   "detail": "lat[-84.1,87.4] lon[-180.0,180.0]"
+  },
+  {
+   "layer": "A数据源",
+   "name": "震级在 [4.4, 9.7]",
+   "pass": true,
+   "detail": "M4.5–M9.5"
+  },
+  {
+   "layer": "A数据源",
+   "name": "深度范围合理 (-10..800 km)",
+   "pass": true,
+   "detail": "min -3.0 / max 700.9 km (负深度 28 条, 均为海平面以上解)"
+  },
+  {
+   "layer": "A数据源",
+   "name": "时间严格升序",
+   "pass": true,
+   "detail": "单调不减 (下游二分/切片依赖此性质)"
+  },
+  {
+   "layer": "A数据源",
+   "name": "无重复事件残留",
+   "pass": true,
+   "detail": "0 对"
+  },
+  {
+   "layer": "A数据源",
+   "name": "无核试验事件",
+   "pass": true,
+   "detail": "残留 0 条 []"
+  },
+  {
+   "layer": "A数据源",
+   "name": "b 值稳定 (M≥5.5, 0.90–1.15)",
+   "pass": true,
+   "detail": "{'1976-1999': 1.054, '2000-2012': 1.026, '2013-2025': 1.033}"
+  },
+  {
+   "layer": "A数据源",
+   "name": "目录新鲜度 < 24h",
+   "pass": true,
+   "detail": "最新事件 2026-12-14 06:09 (10.5h 前)"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥5 归一化 (Σ=1)",
+   "pass": true,
+   "detail": "Σ=1.000000000"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥5 无 NaN/inf",
+   "pass": true,
+   "detail": "min=2.44e-09 max=2.25e-03"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥5 全为正 (无零概率陷阱)",
+   "pass": true,
+   "detail": "最小 2.436e-09"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥5 经度接缝连续 (<2.0x 局部梯度)",
+   "pass": true,
+   "detail": "跨日期线 8.96e-06/1.0° vs 两侧 5.42e-06+1.16e-05/0.5° → 0.53x"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥5 top1% 质量合理 (10–70%)",
+   "pass": true,
+   "detail": "58.8%"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥6 归一化 (Σ=1)",
+   "pass": true,
+   "detail": "Σ=1.000000000"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥6 无 NaN/inf",
+   "pass": true,
+   "detail": "min=2.31e-09 max=2.27e-03"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥6 全为正 (无零概率陷阱)",
+   "pass": true,
+   "detail": "最小 2.315e-09"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥6 经度接缝连续 (<2.0x 局部梯度)",
+   "pass": true,
+   "detail": "跨日期线 9.40e-06/1.0° vs 两侧 5.63e-06+1.22e-05/0.5° → 0.53x"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥6 top1% 质量合理 (10–70%)",
+   "pass": true,
+   "detail": "57.8%"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥7 归一化 (Σ=1)",
+   "pass": true,
+   "detail": "Σ=1.000000000"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥7 无 NaN/inf",
+   "pass": true,
+   "detail": "min=1.54e-09 max=1.72e-03"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥7 全为正 (无零概率陷阱)",
+   "pass": true,
+   "detail": "最小 1.543e-09"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥7 经度接缝连续 (<2.0x 局部梯度)",
+   "pass": true,
+   "detail": "跨日期线 7.04e-06/1.0° vs 两侧 4.19e-06+8.44e-06/0.5° → 0.56x"
+  },
+  {
+   "layer": "B空间场",
+   "name": "M≥7 top1% 质量合理 (10–70%)",
+   "pass": true,
+   "detail": "54.2%"
+  },
+  {
+   "layer": "B空间场",
+   "name": "物理嵌套 P(M5)≥P(M6)≥P(M7)",
+   "pass": true,
+   "detail": "M6>M5 违反 0 格, M7>M6 违反 0 格"
+  },
+  {
+   "layer": "C速率",
+   "name": "M≥5 空间积分 = 全球锚定",
+   "pass": true,
+   "detail": "1789.20 vs 1789.2 /yr"
+  },
+  {
+   "layer": "C速率",
+   "name": "M≥6 空间积分 = 全球锚定",
+   "pass": true,
+   "detail": "149.00 vs 149.0 /yr"
+  },
+  {
+   "layer": "C速率",
+   "name": "M≥7 空间积分 = 全球锚定",
+   "pass": true,
+   "detail": "15.10 vs 15.1 /yr"
+  },
+  {
+   "layer": "C速率",
+   "name": "M≥5 概率随时间单调",
+   "pass": true,
+   "detail": "违反 0 格"
+  },
+  {
+   "layer": "C速率",
+   "name": "M≥6 概率随时间单调",
+   "pass": true,
+   "detail": "违反 0 格"
+  },
+  {
+   "layer": "C速率",
+   "name": "M≥7 概率随时间单调",
+   "pass": true,
+   "detail": "违反 0 格"
+  },
+  {
+   "layer": "C速率",
+   "name": "M≥5 余震期望随窗口单调",
+   "pass": true,
+   "detail": "4.39 ≤ 13.88 ≤ 52.49"
+  },
+  {
+   "layer": "C速率",
+   "name": "M≥7 余震期望随窗口单调",
+   "pass": true,
+   "detail": "0.04 ≤ 0.12 ≤ 0.46"
+  },
+  {
+   "layer": "C速率",
+   "name": "成都 50年概率随震级递减",
+   "pass": true,
+   "detail": "28.4% / 2.7% / 0.28%"
+  },
+  {
+   "layer": "C速率",
+   "name": "唐山 50年概率随震级递减",
+   "pass": true,
+   "detail": "88.5% / 16.5% / 1.81%"
+  },
+  {
+   "layer": "C速率",
+   "name": "东京 50年概率随震级递减",
+   "pass": true,
+   "detail": "100.0% / 81.7% / 15.82%"
+  },
+  {
+   "layer": "C速率",
+   "name": "低震级外推方向正确",
+   "pass": true,
+   "detail": "M4.5/M5.5 = 11.34 (b≈1 应约 10)"
+  },
+  {
+   "layer": "C速率",
+   "name": "余震场空间支撑有限",
+   "pass": true,
+   "detail": "9628 格 ≤ 上限 14400 (25 条主震)"
+  },
+  {
+   "layer": "C速率",
+   "name": "主震序列非空",
+   "pass": true,
+   "detail": "25 条, 最新 M7.4"
+  },
+  {
+   "layer": "D时间",
+   "name": "elapsed_days 与自身时间戳一致 (<1s)",
+   "pass": true,
+   "detail": "最大偏差 0.000s (25 条序列)"
+  },
+  {
+   "layer": "D时间",
+   "name": "主震缓存新鲜度 ≤ 600s",
+   "pass": true,
+   "detail": "最旧 0.8s —— 长跑进程不会冻结 elapsed_days"
+  },
+  {
+   "layer": "D时间",
+   "name": "无 utcnow().timestamp() 混用",
+   "pass": true,
+   "detail": "ok"
+  },
+  {
+   "layer": "E端点",
+   "name": "18 个端点全部 200",
+   "pass": true,
+   "detail": "最慢 1.64s"
+  },
+  {
+   "layer": "E端点",
+   "name": "概率全部在 [0,1]",
+   "pass": true,
+   "detail": "10 条, 范围 0.0122–0.0837"
+  },
+  {
+   "layer": "E端点",
+   "name": "概率区间包含点估计",
+   "pass": true,
+   "detail": "3 个阈值 × 10 条"
+  },
+  {
+   "layer": "E端点",
+   "name": "震区榜按地名去重",
+   "pass": true,
+   "detail": "global + china"
+  },
+  {
+   "layer": "E端点",
+   "name": "城市榜全部在境内",
+   "pass": true,
+   "detail": "20 城"
+  },
+  {
+   "layer": "E端点",
+   "name": "拒绝 M<4.5 查询",
+   "pass": true,
+   "detail": "HTTP 422"
+  },
+  {
+   "layer": "E端点",
+   "name": "成绩单数值 = 生产评估文件",
+   "pass": true,
+   "detail": "M5 62.0 / M6 65.4 / M7 60.9"
+  },
+  {
+   "layer": "E端点",
+   "name": "滚动回测已接入",
+   "pass": true,
+   "detail": "23 季, M5 63.32%"
+  },
+  {
+   "layer": "F确定性",
+   "name": "同点重复查询逐位一致",
+   "pass": true,
+   "detail": "30d=0.000975877985412"
+  },
+  {
+   "layer": "F确定性",
+   "name": "空间场缓存不漂移",
+   "pass": true,
+   "detail": "两次取同一场完全相等"
+  },
+  {
+   "layer": "F确定性",
+   "name": "端点重复调用结果一致",
+   "pass": true,
+   "detail": "10 条逐位相同"
+  },
+  {
+   "layer": "G校准",
+   "name": "M5 头部校准 (top100/top3000 ∈ [0.70,1.45])",
+   "pass": true,
+   "detail": "top100=1.057 top3000=1.061 全网格=0.952"
+  },
+  {
+   "layer": "G校准",
+   "name": "M5 头部残差方向 (观测≥预测=保守)",
+   "pass": true,
+   "detail": "1.061"
+  },
+  {
+   "layer": "G校准",
+   "name": "M6 头部校准 (top100/top3000 ∈ [0.70,1.45])",
+   "pass": true,
+   "detail": "top100=1.001 top3000=1.12 全网格=0.878"
+  },
+  {
+   "layer": "G校准",
+   "name": "M6 头部残差方向 (观测≥预测=保守)",
+   "pass": true,
+   "detail": "1.12"
+  },
+  {
+   "layer": "G校准",
+   "name": "M7 头部校准 (top100/top3000 ∈ [0.70,1.45])",
+   "pass": true,
+   "detail": "top100=1.43 top3000=1.259 全网格=1.029"
+  },
+  {
+   "layer": "G校准",
+   "name": "M7 头部残差方向 (观测≥预测=保守)",
+   "pass": true,
+   "detail": "1.259"
+  },
+  {
+   "layer": "G校准",
+   "name": "校准因子与评估文件一致",
+   "pass": true,
+   "detail": "ok"
+  },
+  {
+   "layer": "G校准",
+   "name": "检验期校正后 obs/pred ∈ [0.80,1.25]",
+   "pass": true,
+   "detail": "M5 1.047 | M6 0.978 | M7 1.138"
+  }
+ ]
+}

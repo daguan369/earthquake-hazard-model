@@ -1,0 +1,51 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+*.egg
+.venv/
+venv/
+.env
+*.log
+.pytest_cache/
+.ruff_cache/
+
+# ---------- Node / 前端 ----------
+node_modules/
+frontend/dist/
+.vite/
+
+# ---------- 工作区与本地缓存 ----------
+.workbuddy/
+.playwright-cli/
+
+# ---------- 数据 ----------
+# 大体积、可重建的原始数据与缓存不入库；
+# 冻结基线的证据文件（data/*.json）必须入库，供他人复算认证与 TEST 指标。
+data/*
+!data/*.json
+*.npy
+*.nc
+*.h5
+*.hdf
+*.tiff
+*.tif
+
+# ---------- IDE / 系统 ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+nul
+NUL
+
+# ---------- 文档与临时产物 ----------
+# 二进制文档与本地草稿不入库；仓库对外只保留 README / DEVELOPER_GUIDE /
+# LICENSE / THIRD_PARTY_NOTICES / CITATION。
+*.docx
+*.tmp
+*.temp

@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-12-14T08:41:53+00:00",
+  "results": [
+    {
+      "section": "目录",
+      "check": "无量值 NaN",
+      "pass": true,
+      "detail": "207027 事件"
+    },
+    {
+      "section": "目录",
+      "check": "纬度在 [-90,90]",
+      "pass": true,
+      "detail": "min=-84.13 max=87.39"
+    },
+    {
+      "section": "目录",
+      "check": "经度在 [-180,180]",
+      "pass": true,
+      "detail": "min=-180.00 max=180.00"
+    },
+    {
+      "section": "目录",
+      "check": "震级在 [0,10]",
+      "pass": true,
+      "detail": "min=4.5 max=9.5"
+    },
+    {
+      "section": "目录",
+      "check": "深度非负",
+      "pass": true,
+      "detail": "min=-3.0 km"
+    },
+    {
+      "section": "目录",
+      "check": "时间严格非降",
+      "pass": true,
+      "detail": "-2208574800000 → 1797199790202"
+    },
+    {
+      "section": "目录",
+      "check": "无明显重复事件",
+      "pass": true,
+      "detail": "疑似重复 0 条 (0.000%)"
+    },
+    {
+      "section": "目录",
+      "check": "无核试验事件污染",
+      "pass": true,
+      "detail": "10 个已知试验场全部为空"
+    },
+    {
+      "section": "目录",
+      "check": "b 值稳定于 M≥5.5 (0.90–1.15)",
+      "pass": true,
+      "detail": "{'2000-2010': 1.03, '2010-2016': 0.997, '2016-2026': 1.051}"
+    },
+    {
+      "section": "目录",
+      "check": "M≥4.5 的 b 值漂移已记录 (<0.30)",
+      "pass": true,
+      "detail": "1.059 → 1.151 → 1.225 (漂移 0.166 = 探测能力提升, 非物理变化)"
+    },
+    {
+      "section": "目录",
+      "check": "模型使用的 b 值与实测一致 (<0.05)",
+      "pass": true,
+      "detail": "B_GLOBAL=1.030 vs 实测中位 1.030"
+    },
+    {
+      "section": "目录",
+      "check": "震级精度正常 (<35% 落在 .0/.5)",
+      "pass": true,
+      "detail": "29.9% 落在半整数"
+    },
+    {
+      "section": "场",
+      "check": "M5 归一化 = 1",
+      "pass": true,
+      "detail": "1.000000000000"
+    },
+    {
+      "section": "场",
+      "check": "M5 非负",
+      "pass": true,
+      "detail": "min=2.436e-09"
+    },
+    {
+      "section": "场",
+      "check": "M5 权重在单纯形上",
+      "pass": true,
+      "detail": "sum=1.000000 max=0.576"
+    },
+    {
+      "section": "场",
+      "check": "M6 归一化 = 1",
+      "pass": true,
+      "detail": "1.000000000000"
+    },
+    {
+      "section": "场",
+      "check": "M6 非负",
+      "pass": true,
+      "detail": "min=2.315e-09"
+    },
+    {
+      "section": "场",
+      "check": "M6 权重在单纯形上",
+      "pass": true,
+      "detail": "sum=1.000000 max=0.415"
+    },
+    {
+      "section": "场",
+      "check": "M7 归一化 = 1",
+      "pass": true,
+      "detail": "1.000000000000"
+    },
+    {
+      "section": "场",
+      "check": "M7 非负",
+      "pass": true,
+      "detail": "min=1.543e-09"
+    },
+    {
+      "section": "场",
+      "check": "M7 权重在单纯形上",
+      "pass": true,
+      "detail": "sum=1.000000 max=0.360"
+    },
+    {
+      "section": "场",
+      "check": "合成事件跨日期线闭合 (接缝值 ≥ 峰值的 90%)",
+      "pass": true,
+      "detail": "接缝 1.007e+00 vs 峰值 1.007e+00 → 100.0%"
+    },
+    {
+      "section": "场",
+      "check": "接缝闭合度与内部经线相当 (差值 < 5pp)",
+      "pass": true,
+      "detail": "日期线 100.0% vs 内部 100.0%"
+    },
+    {
+      "section": "场",
+      "check": "M7 汤加/克马德克接缝带未被削弱",
+      "pass": true,
+      "detail": "接缝 8.135e-05 vs 邻近内部 3.339e-05"
+    },
+    {
+      "section": "率",
+      "check": "Σ背景率(M≥5) = 锚点 1789.2",
+      "pass": true,
+      "detail": "1789.200000"
+    },
+    {
+      "section": "率",
+      "check": "Σ背景率(M≥6) = 锚点 149.0",
+      "pass": true,
+      "detail": "149.000000"
+    },
+    {
+      "section": "率",
+      "check": "Σ背景率(M≥7) = 锚点 15.1",
+      "pass": true,
+      "detail": "15.100000"
+    },
+    {
+      "section": "率",
+      "check": "逐格单调 λ(M5) ≥ λ(M6) ≥ λ(M7)",
+      "pass": true,
+      "detail": "违反格数 M5<M6: 0, M6<M7: 0"
+    },
+    {
+      "section": "率",
+      "check": "逐格 P(7d) ≤ P(30d) ≤ P(365d)",
+      "pass": true,
+      "detail": "违反 0 / 0"
+    },
+    {
+      "section": "率",
+      "check": "概率在 [0,1]",
+      "pass": true,
+      "detail": "min=3.242e-06 max=0.949974"
+    },
+    {
+      "section": "率",
+      "check": "M≥4.5 的率 ≈ M≥5 的 3.3 倍 (GR 外推)",
+      "pass": true,
+      "detail": "M4.5=5856.8 M5=1789.2 比值 3.27 (期望 3.27)"
+    },
+    {
+      "section": "时间",
+      "check": "本机时区偏移量 (说明风险存在)",
+      "pass": true,
+      "detail": "UTC+8h —— naive.utcnow().timestamp() 会按本地时区解释"
+    },
+    {
+      "section": "时间",
+      "check": "无 utcnow() 混用 (词法检查)",
+      "pass": true,
+      "detail": "ok"
+    },
+    {
+      "section": "时间",
+      "check": "评估脚本不用 timestamp() 构造窗口",
+      "pass": true,
+      "detail": "ok"
+    },
+    {
+      "section": "时间",
+      "check": "余震已过天数与 UTC 一致 (<0.01 天)",
+      "pass": true,
+      "detail": "最大偏差 0.000 天"
+    },
+    {
+      "section": "端点",
+      "check": "point() 与 probability() 同格同值",
+      "pass": true,
+      "detail": "0.000975878 vs 0.000975878"
+    },
+    {
+      "section": "端点",
+      "check": "逐格 区间下界 ≤ 点估计 ≤ 上界",
+      "pass": true,
+      "detail": "违反 0 格"
+    },
+    {
+      "section": "端点",
+      "check": "余震期望数随窗口单调不减",
+      "pass": true,
+      "detail": "7d=4.390 30d=13.879"
+    },
+    {
+      "section": "端点",
+      "check": "余震率随阈值单调下降",
+      "pass": true,
+      "detail": "M5=13.879 M6=1.295"
+    },
+    {
+      "section": "端点",
+      "check": "50 年超越概率随震级单调下降",
+      "pass": true,
+      "detail": "违反 0/5 个测点"
+    },
+    {
+      "section": "端点",
+      "check": "逐格 P(M5) ≥ P(M6) ≥ P(M7) (三个窗口)",
+      "pass": true,
+      "detail": "违反 0 格次"
+    },
+    {
+      "section": "端点",
+      "check": "城市表全部位于中国境内",
+      "pass": true,
+      "detail": "59 个城市全部通过"
+    }
+  ],
+  "n_pass": 42,
+  "n_fail": 0
+}

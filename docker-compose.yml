@@ -1,0 +1,29 @@
+# 单服务即可：后端在 8000 端口同时托管 API 与前端 dist。
+# 原配置引用了不存在的 backend/Dockerfile、frontend/Dockerfile，
+# 且挂载了可能不存在的 ./.env（Docker 会把它建成目录），故重写。
+#
+# 显式指定项目名：Compose 默认取目录名，若仓库被 clone 到中文目录
+# （例如「地震预测大模型」），项目名会被规整为空，导致
+# "project name must not be empty" 而无法启动。
+name: earthquake-hazard
+
+services:
+  earthquake:
+    build: .
+    image: earthquake-hazard:2.1
+    ports:
+      - "8000:8000"
+    environment:
+      API_HOST: 0.0.0.0
+      API_PORT: "8000"
+      TZ: Asia/Shanghai
+    volumes:
+      # 仅挂载数据目录；.env 可选，存在时用 --env-file .env 传入
+      - ./data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 180s
