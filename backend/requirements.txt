@@ -9,7 +9,7 @@
 fastapi==0.136.1
 uvicorn[standard]==0.47.0
 pydantic==2.13.4
-pydantic-settings==2.14.1
+pydantic-settings==2.14.2
 python-dotenv==1.2.2
 
 # --- 数值计算（场组装与概率模型的核心） ---
@@ -18,8 +18,8 @@ scipy==1.17.1
 
 # --- 数据抓取 ---
 requests==2.34.2
-urllib3==2.7.0
-aiohttp==3.13.5
+urllib3==2.8.0
+aiohttp==3.14.4
 httpx==0.28.1
 
 # --- 报告导出（必需） ---
